@@ -1,4 +1,4 @@
-
+![Nautilus Labs: Frontier models for financial markets](assets/hero.svg)
 
 Nautilus Labs is a frontier AI research lab developing specialized models for probabilistic financial forecasting. Through **Seneca**, our proprietary research and production platform, we build, train, validate, and deploy market-specific frontier models across financial asset classes.
 
