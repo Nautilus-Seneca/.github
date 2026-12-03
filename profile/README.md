@@ -8,12 +8,13 @@ Nautilus Labs is a frontier AI research lab developing specialized models for pr
 
 Connect reasoning models, coding agents, quantitative systems, and financial applications to structured probabilistic market intelligence through APIs and the hosted Model Context Protocol (MCP).
 
-| Integration | Build with it | Resources |
+| Integration | Quickstart | Research |
 | :--- | :--- | :--- |
-| OpenAI Responses API | Financial intelligence for reasoning agents | [Read article](https://www.tomserres.com/p/autonomous-quant-agents-grounding) |
-| OpenAI Codex CLI | Quantitative engineering and coding workflows | [Read article](https://www.tomserres.com/p/autonomous-quant-agents-grounding) |
-| Anthropic Claude Code | Probabilistic intelligence in your terminal | [Read article](https://www.tomserres.com/p/plugging-seneca-into-claude-code) |
-| Custom MCP clients | Proprietary agents and institutional applications | [Request access](https://nautilus.finance/apply) |
+| OpenAI Responses API | [Connect a reasoning agent](https://github.com/Nautilus-Seneca/seneca-mcp/blob/main/docs/openai-responses-api.md) | [Read article](https://www.tomserres.com/p/autonomous-quant-agents-grounding) |
+| OpenAI Codex CLI | [Connect Codex](https://github.com/Nautilus-Seneca/seneca-mcp/blob/main/docs/codex-cli.md) | [Read article](https://www.tomserres.com/p/autonomous-quant-agents-grounding) |
+| Anthropic Claude Code | [Connect Claude Code](https://github.com/Nautilus-Seneca/seneca-mcp/blob/main/docs/claude-code.md) | [Read article](https://www.tomserres.com/p/plugging-seneca-into-claude-code) |
+| ChatGPT / Claude.ai | [Connect using OAuth](https://github.com/Nautilus-Seneca/seneca-mcp/blob/main/docs/oauth-connectors.md) | Custom connectors |
+| Custom MCP clients | [Connect your application](https://github.com/Nautilus-Seneca/seneca-mcp/blob/main/docs/custom-clients.md) | [MCP specification](https://modelcontextprotocol.io/) |
 
 ### Hosted MCP gateway
 
@@ -21,17 +22,37 @@ Connect reasoning models, coding agents, quantitative systems, and financial app
 https://api.nautilus.finance/mcp
 ```
 
-Remote streamable HTTP over HTTPS. Authorized Seneca credentials are required. [Request credentials](https://nautilus.finance/apply).
+Remote Streamable HTTP over HTTPS. Connect using Seneca API credentials or OAuth for supported custom connectors. [Authentication](https://github.com/Nautilus-Seneca/seneca-mcp/blob/main/docs/authentication.md) · [Request credentials](https://nautilus.finance/apply).
 
-![Seneca hosted MCP architecture](../assets/mcp-architecture.svg)
+![Seneca hosted MCP architecture](../assets/mcp-architecture-v2.svg)
+
+### Six MCP tools
+
+| Tool | Intelligence | Forecast credits |
+| :--- | :--- | ---: |
+| `list_assets` | Supported assets, horizons, units and glossary | 0 |
+| `latest_forecast` | Latest summary or full forecast distribution | 1 |
+| `forecast_at` | Forecast issued on a specific bar | 1 |
+| `forecast_history` | Historical forecasts, up to 168 rows per request | 1 per row |
+| `realized_scores` | Recent calibration and statistical verification | 0 |
+| `market_data` | Actual hourly or 15-minute market bars | 0 |
+
+Bitcoin, Ethereum and Solana forecasts are published hourly, with horizons of 1–4 hours. [Full tool reference](https://github.com/Nautilus-Seneca/seneca-mcp/blob/main/docs/forecast-tools.md).
 
 ## Developer resources
 
 | Repository | Description |
 | :--- | :--- |
-| [forecast-examples](https://github.com/Nautilus-Seneca/forecast-examples) | Explore Seneca forecast examples. |
+| [seneca-mcp](https://github.com/Nautilus-Seneca/seneca-mcp) | Hosted MCP integration guides, client configurations, six tools and 12 agent workflows. |
+| [forecast-examples](https://github.com/Nautilus-Seneca/forecast-examples) | Eight executable Python research examples, REST API utilities and empirical forecast verification. |
 
-Additional integration guides, developer tools, and public research resources will be published as they become available.
+**Consume. Interpret. Verify. Build.** Connect agents through MCP, analyze probabilistic forecasts, and evaluate them against realized market data using the companion Python examples.
+
+[Getting started](https://github.com/Nautilus-Seneca/seneca-mcp/blob/main/docs/getting-started.md) · [Agent workflows](https://github.com/Nautilus-Seneca/seneca-mcp/tree/main/workflows) · [Forecast verification](https://github.com/Nautilus-Seneca/seneca-mcp/blob/main/docs/forecast-verification.md) · [Python examples](https://github.com/Nautilus-Seneca/forecast-examples/tree/main/examples)
+
+### Agent skills & context
+
+[Seneca agent instructions](https://github.com/Nautilus-Seneca/forecast-examples/blob/main/AGENTS.md) · [Seneca Forecasts skill](https://github.com/Nautilus-Seneca/forecast-examples/blob/main/skills/seneca-forecasts/SKILL.md) · [Python REST client](https://github.com/Nautilus-Seneca/forecast-examples/blob/main/seneca.py)
 
 ## The Seneca platform
 
