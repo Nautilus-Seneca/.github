@@ -1,4 +1,4 @@
-![Nautilus Labs: Frontier models for financial markets](assets/hero.svg)
+![Nautilus Labs: Frontier models for financial markets](../assets/hero.svg)
 
 Nautilus Labs is a frontier AI research lab developing specialized models for probabilistic financial forecasting. Through **Seneca**, our proprietary research and production platform, we build, train, validate, and deploy market-specific frontier models across financial asset classes.
 
@@ -23,7 +23,7 @@ https://api.nautilus.finance/mcp
 
 Remote streamable HTTP over HTTPS. Authorized Seneca credentials are required. [Request credentials](https://nautilus.finance/apply).
 
-![Seneca hosted MCP architecture](assets/mcp-architecture.svg)
+![Seneca hosted MCP architecture](../assets/mcp-architecture.svg)
 
 ## Developer resources
 
@@ -35,7 +35,7 @@ Additional integration guides, developer tools, and public research resources wi
 
 ## The Seneca platform
 
-![Shared architecture and specialized asset-class models](assets/frontier-models.svg)
+![Shared architecture and specialized asset-class models](../assets/frontier-models.svg)
 
 Seneca combines financial market-state encoding, transformer-based temporal representations, generative diffusion, automated model training and selection, and statistical validation within a unified research and production architecture.
 
@@ -45,7 +45,7 @@ Digital assets (BTC, ETH, SOL) are in production. The architecture is designed t
 
 ## Forecast intelligence
 
-![Illustrative forecast distribution and intelligence components](assets/forecast-intelligence.svg)
+![Illustrative forecast distribution and intelligence components](../assets/forecast-intelligence.svg)
 
 Seneca produces structured forecast objects rather than single-point predictions. These objects describe direction, magnitude, potential trajectories, quantiles, and uncertainty. Resolved forecasts support statistical verification and calibration research.
 
