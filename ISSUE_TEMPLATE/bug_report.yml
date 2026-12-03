@@ -1,0 +1,73 @@
+name: Report a bug
+description: Report a reproducible problem with public Seneca developer resources.
+title: '[Bug]: '
+body:
+- type: markdown
+  attributes:
+    value: '**Public submission:** Do not include API keys, authorization headers,
+      account details, confidential trading data or proprietary code. For security
+      vulnerabilities, use the repository Security tab or contact Nautilus Labs privately.'
+- type: dropdown
+  id: area
+  attributes:
+    label: Affected area
+    description: Select the relevant component.
+    options:
+    - MCP integration
+    - REST API / Python examples
+    - Forecast interpretation or data
+    - Documentation
+    - Agent workflows
+    - Other
+  validations:
+    required: true
+- type: input
+  id: environment
+  attributes:
+    label: Environment
+    description: Client, OS, Python or SDK version as applicable.
+  validations:
+    required: true
+- type: textarea
+  id: expected
+  attributes:
+    label: Expected behavior
+    description: What should happen?
+  validations:
+    required: true
+- type: textarea
+  id: actual
+  attributes:
+    label: Actual behavior
+    description: What happened instead?
+  validations:
+    required: true
+- type: textarea
+  id: steps
+  attributes:
+    label: Steps to reproduce
+    description: Include a minimal reproducible example using non-sensitive data.
+  validations:
+    required: true
+- type: textarea
+  id: context
+  attributes:
+    label: Forecast context
+    description: Asset, horizon, UTC timestamp, tool and sanitized parameters, if
+      applicable.
+  validations:
+    required: false
+- type: textarea
+  id: logs
+  attributes:
+    label: Sanitized logs or screenshots
+    description: Remove all secrets and confidential information.
+  validations:
+    required: false
+- type: checkboxes
+  id: public_ack
+  attributes:
+    label: Public submission
+    options:
+    - label: I have removed credentials and confidential information from this report.
+      required: true

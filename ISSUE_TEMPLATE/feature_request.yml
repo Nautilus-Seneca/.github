@@ -1,0 +1,67 @@
+name: Request a feature
+description: Suggest a new capability, asset, integration or developer resource.
+title: '[Feature]: '
+body:
+- type: markdown
+  attributes:
+    value: '**Public submission:** Do not include API keys, authorization headers,
+      account details, confidential trading data or proprietary code. For security
+      vulnerabilities, use the repository Security tab or contact Nautilus Labs privately.'
+- type: dropdown
+  id: area
+  attributes:
+    label: Feature area
+    description: Select the primary area.
+    options:
+    - Asset coverage
+    - Forecast horizons or frequency
+    - Forecast intelligence
+    - MCP / REST / streaming
+    - SDKs and developer tools
+    - Research examples or agent workflows
+    - Documentation
+    - Other
+  validations:
+    required: true
+- type: textarea
+  id: problem
+  attributes:
+    label: Problem or opportunity
+    description: What are you trying to accomplish?
+  validations:
+    required: true
+- type: textarea
+  id: proposal
+  attributes:
+    label: Proposed capability
+    description: Describe the desired behavior.
+  validations:
+    required: true
+- type: textarea
+  id: application
+  attributes:
+    label: Application and expected value
+    description: How would this help your research or application?
+  validations:
+    required: true
+- type: textarea
+  id: requirements
+  attributes:
+    label: Technical requirements
+    description: Assets, horizons, fields, delivery methods or other requirements.
+  validations:
+    required: false
+- type: textarea
+  id: alternatives
+  attributes:
+    label: Alternatives or additional context
+    description: Share public references or examples where useful.
+  validations:
+    required: false
+- type: checkboxes
+  id: public_ack
+  attributes:
+    label: Public submission
+    options:
+    - label: I have removed credentials and confidential information from this report.
+      required: true
