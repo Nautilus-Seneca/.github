@@ -2,7 +2,7 @@
 
 Nautilus Labs is a frontier AI research lab developing specialized models for probabilistic financial forecasting. Through **Seneca**, our proprietary research and production platform, we build, train, validate, and deploy market-specific frontier models across financial asset classes.
 
-[Website](https://www.nautilus.finance/) · [Request Early Access](https://nautilus.finance/apply) · [Contact](mailto:contact@nautilus.finance)
+[Website](https://www.nautilus.finance/) · [Request Early Access](https://nautilus.finance/apply) · [Developer Community](https://github.com/orgs/Nautilus-Seneca/discussions) · [Contact](mailto:contact@nautilus.finance)
 
 ## Build with Seneca
 
@@ -53,6 +53,19 @@ Bitcoin, Ethereum and Solana forecasts are published hourly, with horizons of 1�
 ### Agent skills & context
 
 [Seneca agent instructions](https://github.com/Nautilus-Seneca/forecast-examples/blob/main/AGENTS.md) · [Seneca Forecasts skill](https://github.com/Nautilus-Seneca/forecast-examples/blob/main/skills/seneca-forecasts/SKILL.md) · [Python REST client](https://github.com/Nautilus-Seneca/forecast-examples/blob/main/seneca.py)
+
+## Developer community
+
+Join developers, quantitative researchers and financial professionals exploring and building with Seneca. Our [GitHub Discussions](https://github.com/orgs/Nautilus-Seneca/discussions) bring together integration support, forecast intelligence, Market Physics research, project showcases and product feedback.
+
+| Community resource | Explore |
+| :--- | :--- |
+| Start here | [Developer ecosystem introduction](https://github.com/Nautilus-Seneca/seneca-mcp/discussions/1) · [Introduce yourself](https://github.com/Nautilus-Seneca/seneca-mcp/discussions/9) |
+| Technical support | [Developer support & troubleshooting](https://github.com/Nautilus-Seneca/seneca-mcp/discussions/11) · [Claude Code](https://github.com/Nautilus-Seneca/seneca-mcp/discussions/2) · [OpenAI & Codex](https://github.com/Nautilus-Seneca/seneca-mcp/discussions/3) |
+| Forecast intelligence | [The forecast is a distribution](https://github.com/Nautilus-Seneca/seneca-mcp/discussions/4) · [Forecast calibration](https://github.com/Nautilus-Seneca/seneca-mcp/discussions/5) · [Eight research examples](https://github.com/Nautilus-Seneca/seneca-mcp/discussions/6) |
+| Build & contribute feedback | [Built with Seneca](https://github.com/Nautilus-Seneca/seneca-mcp/discussions/7) · [Feature requests](https://github.com/Nautilus-Seneca/seneca-mcp/discussions/10) · [Asset-class poll](https://github.com/Nautilus-Seneca/seneca-mcp/discussions/8) |
+
+[Join the developer community](https://github.com/orgs/Nautilus-Seneca/discussions)
 
 ## The Seneca platform
 
